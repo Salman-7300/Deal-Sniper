@@ -1,38 +1,5 @@
 [
  {
-  "guid": "cab8e4368910cc0e44cc1922",
-  "title": "Refurbished - Lenovo ThinkCentre M80Q Tiny i5-10500T 16GB Ram 256B M.2 NVMe [224,10€ möglich]",
-  "link": "https://www.mydealz.de/deals/refurbished-lenovo-thinkcentre-m80q-tiny-i5-10500t-16gb-ram-256b-m2-nvme-22410eur-moglich-2818489",
-  "price": 249.0,
-  "merchant": "eBay",
-  "haystack": "refurbished - lenovo thinkcentre m80q tiny i5-10500t 16gb ram 256b m.2 nvme [224,10€ möglich] 249€ - ebay wer hier einen guten windows 11 tauglichen office-pc braucht, ist mit dem gerät gut dabei. lenovo thinkcentre m80q tiny mit i5-10500t und 16gb ram, sowie 256b m.2 nvme. ausstattung: - prozessor: intel core i5-10500t (6c/12t, 2,3ghz base, 3,8ghz turbo) - arbeitsspeicher: 16 gb ram (2 slots verfügbar) - speicher: 256 gb m.2 nvme (1x nvme belegt, 1x sata frei) - betriebssystem: windows 11 pro (lizenz im bios hinterlegt) anschlüsse: - 1x usb-c (front) - 1x usb-a (front) - 1x audio 3,5mm (front) die anschlüsse hinten sind leider typabhängig und ob in den optionalen anschlüssen was verbaut ist, geht aus der beschreibung nicht hervor. definitiv aber: - 1x displayport - 1x hdmi - 1x gigabit ethernet - 4x usb 3.2 typ a es handelt sich um ein aufgearbeitetes gerät, deshalb ist ein preisvergleich mit einem neugerät nicht möglich. was genaues kann ich erst sagen, wenn mein gerät eingetroffen ist. windows konto zwang: microsoft macht es immer schwieriger, die offline-accounts zu erstellen. dazu gibt es aber diverse anleitungen im internet, je nach windows-version. wintotal.de/tipp/windows-11-25h2-ohne-microsoft-konto-installieren/ windows von unnötiger software und funktionen befreien: auch könnt ihr euer windows von sämtlicher unnützter software befreien. schaut dazu einfach hier mal: github.com/raphire/win11debloat dieser mini-pc ist: gut geeignet für: surfen und office home assistant proxmox videos schauen und streaming programmieren leichte bildbearbeitung ältere oder weniger anspruchsvolle spiele eingeschränkt bei: aktuellen aaa-spielen mit hoher bildrate professioneller video- oder 3d-bearbeitung ki-anwendungen und sehr rechenintensiven aufgaben",
-  "rule": "Mini-PC (Ryzen oder N100)",
-  "temp": 375,
-  "found_at": "2026-08-12T15:50:30.417586+02:00"
- },
- {
-  "guid": "87aa86f7ec5019a23dba9530",
-  "title": "Lexar 8GB DDR4-3200 SO-DIMM für Laptops, Notebooks und Mini-PCs",
-  "link": "https://www.mydealz.de/deals/lexar-8gb-ddr4-3200-so-dimm-fur-laptops-notebooks-und-mini-pcs-2824199",
-  "price": 35.99,
-  "merchant": "Amazon",
-  "haystack": "lexar 8gb ddr4-3200 so-dimm für laptops, notebooks und mini-pcs 35,99€ - amazon bei amazon gibt es den 8gb einzelriegel ddr4-3200 als so-dimm für 35,99€ m. nächster preis sind 48,32€ ebenfalls bei amazon in gleichen angebot. sonst erst ab 59€ zu bekommen. natürlich nicht so günstig wie letztes jahr, aber vielleicht eine idee für leite die nicht warten wollen.",
-  "rule": "Mini-PC (Ryzen oder N100)",
-  "temp": 195,
-  "found_at": "2026-08-12T21:29:05.939010+02:00"
- },
- {
-  "guid": "539bb23438745c26384dafda",
-  "title": "ECS Elitegroup LIVA Q3 Plus Mini-PC (Ryzen Embedded V1605B, 8GB RAM, 128GB eMMC, HDMI, Mini-DP, 3x USB-A, LAN, microSD, 74x52.1x74mm)",
-  "link": "https://www.mydealz.de/deals/ecs-elitegroup-liva-q3-plus-mini-pc-ryzen-embedded-v1605b-8gb-ddr4-128gb-emmc-hdmi-mini-dp-3x-usb-a-microsd-74x521x74mm-2812816",
-  "price": 169.0,
-  "merchant": "Mindfactory",
-  "haystack": "ecs elitegroup liva q3 plus mini-pc (ryzen embedded v1605b, 8gb ram, 128gb emmc, hdmi, mini-dp, 3x usb-a, lan, microsd, 74x52.1x74mm) 169€ - mindfactory mindfactory hat gerade einen aus meiner sicht recht interessanten mini-pc im mindstar . für 169€ inkl. versand erhält man das modell liva liva q3 plus 1605 mit einem ryzen embedded v1605b , 8gb ddr4-2400 und 128gb emmc . zum aktuellen zeitpunkt sind zehn exemplare verfügbar . normalerweise werden 207,90€ fällig. der prozessor , welcher noch auf der ersten zen-generation basiert, ist natürlich absolut kein kraftprotz . am ehesten ist er mit dem ryzen 5 2500u vergleichbar , welcher früher in budget-laptops verbaut wurde. vom pcmag gab es damals zum erscheinen trotzdem eine recht anständige bewertung. eta prime hat den mini-würfel vor fünf jahren ebenfalls in einem video getestet: [shortcode id=\"20331116\"/] achtung: der ram ist leider fest verlötet und nicht erweiterbar ! hier geht es zur produktseite des herstellers. spezifikationen laut geizhals (leicht korrigiert) formfaktor mini-pc cpu amd ryzen embedded v1605b, 4c/8t, 2.00-3.60ghz, 4mib+2mib cache, 15w tdp, 12-25w ctdp, codename \"great horned owl\" (zen, gf 14nm) chipsatz soc (system-on-chip) ram 8gb ddr4-2400 (verlötet und nicht erweiterbar) flash 128gb emmc grafik amd radeon vega 8 graphics (igpu), 8cu/512sp, 1.10ghz, architektur \"gcn 5.0\" anschlüsse hinten 1x mini displayport 1.4, 1x hdmi 2.0, 1x rj-45 (1000base-t), 1x dc-in hohlbuchse (netzanschluss) anschlüsse vorne/seitlich 2x usb-a 3.0 (5gb/s), 1x usb-a 2.0 (480mb/s) wireless wi-fi 5 (wlan 802.11a/b/g/n/ac), bluetooth 4.1 betriebssystem ohne netzteil extern 36w, hohlstecker (13v/2.77a) abmessungen 74x52.1x74mm (bxhxt) gewicht 359g besonderheiten sicherheitsschloss (kensington security slot), vesa-halterung inkludiert (75x75/100x100) farbe schwarz garantie ein jahr",
-  "rule": "Mini-PC (Ryzen oder N100)",
-  "temp": 447,
-  "found_at": "2026-08-13T05:01:17.411323+02:00"
- },
- {
   "guid": "a7183c5b41a6c40b7ccdebca",
   "title": "MSI MAG 274QPF X32 | Fast-IPS, WQHD, 27\", 320Hz, 300cd/m², 400cd/m² HDR, 97% DCI-P3, entspiegelt, 2x HDMI 2.1, G-Sync, FreeSync",
   "link": "https://www.mydealz.de/deals/msi-mag-274qpf-x32-fast-ips-wqhd-27-320hz-300cdm2-400cdm2-hdr-97-dci-p3-entspiegelt-2x-hdmi-21-g-sync-freesync-2819036",
@@ -1648,5 +1615,38 @@
   "rule": "Mini-PC (Ryzen oder N100)",
   "temp": 378,
   "found_at": "2026-12-06T14:36:16.724716+01:00"
+ },
+ {
+  "guid": "bbc88bea3fb5b19077823b49",
+  "title": "GIGABYTE G27Q20T 27 Zoll WQHD IPS Monitor | 210Hz (OC), G-Sync und FreeSync Premium | 3 Jahre Garantie",
+  "link": "https://www.mydealz.de/deals/gigabyte-g27q20t-27-zoll-wqhd-ips-monitor-210hz-oc-g-sync-und-freesync-premium-3-jahre-garantie-2890909",
+  "price": 119.0,
+  "merchant": "Amazon",
+  "haystack": "gigabyte g27q20t 27 zoll wqhd ips monitor | 210hz (oc), g-sync und freesync premium | 3 jahre garantie 119€ - amazon hi zusammen, der gigabyte g27q20t ist ein 27-zoll-wqhd-monitor mit superspeed-ips-panel und entspiegelter oberfläche. die hauptzahl ist 200 hz, per übertaktung schafft er 210 hz. eckdaten: 2560 x 1440, 109 ppi, flaches gehäuse 200 hz, 210 hz im oc-modus über displayport 1.4 freesync premium und g-sync compatible, bildwiederholung von 48 bis 200 hz über displayport 94 % dci-p3 farbraum 2x hdmi 2.0, 1x displayport 1.4, kopfhöreranschluss standfuß neigbar (+20°/-5°), vesa 100 x 100 der haken: über hdmi 2.0 gibt es in wqhd nur 144 hz, für die volle bildwiederholrate braucht ihr also displayport. der standfuß lässt sich nicht in der höhe verstellen. die helligkeit liegt typisch bei 350 cd/m², das panel ist nicht spiegelnd. für sehr helle räume ist das eher knapp bemessen. gigabyte für euch interessant, wenn ihr schnell spielt und wqhd mit hoher bildwiederholrate sucht. eher nichts für euch, wenn ihr höhenverstellung oder mehr helligkeit braucht.",
+  "rule": "27\" WQHD Monitor 144Hz+",
+  "temp": 142,
+  "found_at": "2026-12-07T16:31:01.274908+01:00"
+ },
+ {
+  "guid": "29c315e1d56cec4c0a986ff0",
+  "title": "27-Zoll-Gaming-Monitor MSI MAG 274QRFWDE E20 (WQHD, IPS, 200 Hz) + Controller Force GC200 White gratis | 187,90 € inkl. Versand",
+  "link": "https://www.mydealz.de/deals/msi-mag-274qrfwde-e20-force-gc200-white-gratis-fur-18790-eur-inkl-versand-27-zoll-wqhd-rapid-ips-200-hz-2890727",
+  "price": 187.9,
+  "merchant": "Mindfactory",
+  "haystack": "27-zoll-gaming-monitor msi mag 274qrfwde e20 (wqhd, ips, 200 hz) + controller force gc200 white gratis | 187,90 € inkl. versand 187,90€ - mindfactory wenn ihr einen weißen gaming-monitor sucht: bei mindfactory kostet der msi mag 274qrfwde e20 179,00 € plus 8,90 € versand. der weiße msi force gc200 wird automatisch mit 0 € im warenkorb angezeigt. beides habe ich zusammen im warenkorb geprüft. der monitor hat 27 zoll, wqhd (2560 × 1440), ein mattes rapid-ips-panel und bis zu 200 hz über displayport. es gibt dazu zwei hdmi-2.0b-anschlüsse und einen höhenverstellbaren, schwenkbaren standfuß mit pivot. das gamepad ist kabelgebunden und für pc und android gedacht. der eigentliche vorteil ist die zugabe. der günstigste vergleich für den weißen monitor allein lag bei idealo bei 195,05 € inklusive versand. dafür habe ich keinen geschätzten controllerpreis obendrauf gerechnet. achtet darauf, dass der gc200 im warenkorb tatsächlich für 0 € auftaucht. die aktion gilt laut mindfactory nur solange der vorrat reicht. preisvergleich: https://www.idealo.de/preisvergleich/offersofproduct/214792584_-mag-274qrfwde-e20-msi.html",
+  "rule": "27\" WQHD Monitor 144Hz+",
+  "temp": 193,
+  "found_at": "2026-12-07T16:31:01.670245+01:00"
+ },
+ {
+  "guid": "0e032c60916d423eaa7b1695",
+  "title": "SOYO M5 Mini-PC (AMD Ryzen 3 4300U, 16GB RAM, 512GB SSD, Win 11 Pro, Triple-4K) für 205,22€ inkl. Versand @ AliExpress",
+  "link": "https://www.mydealz.de/deals/soyo-m5-mini-pc-amd-ryzen-3-4300u-16gb-ram-512gb-ssd-win-11-pro-triple-4k-fur-20522eur-inkl-versand-at-aliexpress-2890831",
+  "price": 205.22,
+  "merchant": "AliExpress",
+  "haystack": "soyo m5 mini-pc (amd ryzen 3 4300u, 16gb ram, 512gb ssd, win 11 pro, triple-4k) für 205,22€ inkl. versand @ aliexpress 205,22€ - aliexpress bei aliexpress gibt es den kompakten soyo m5 mini-pc in der ausstattung mit 16 gb ram und 512 gb ssd aktuell mit dem gutscheincode 12csde15 für 205,22 € (statt 220,22 €). hardware &amp; komponenten im detail - prozessor (cpu): amd ryzen 3 4300u (4 kerne / 4 threads, bis zu 3,7 ghz takt, 7nm-fertigung, 15w tdp). im vergleich zu typischen einsteiger-chips dieser preisklasse (wie intel n100 oder n150) bietet der ryzen spürbar mehr leistung im alltag und bei multitasking. - grafik (gpu): integrierte amd radeon vega grafik. diese liefert fast die doppelte grafikleistung klassischer intel n-serie mini-pcs und sorgt für eine flüssige 4k-darstellung sowie reserven für leichtes gaming. - arbeitsspeicher (ram) : 16 gb ddr4 (4266 mhz) im dual-channel-betrieb. der speicher ist fest verlötet (nicht erweiterbar), reicht für die gedachten einsatzgebiete aber problemlos aus. - speicher (ssd) : vorinstalliert ist eine 512 gb m.2 2280 sata-ssd. zusätzlich befindet sich im gehäuse ein zweiter freier m.2-steckplatz (2280), über den sich der speicherplatz bequem erweitern lässt. - konnektivität &amp; anschlüsse: - vorne : 1x usb-c (10 gbit/s, inkl. bildausgabe), 2x usb-a (10 gbit/s), 3,5-mm-klinke - hinten: 4x usb-a (5 gbit/s), 1x hdmi 2.0, 1x displayport 1.4, 1x gigabit-lan (rj45) - funk : wifi 5 &amp; bluetooth - gehäuse &amp; betriebssystem : kompakte maße (ca. 128 × 128 × 45 mm, rund 530 g) inklusive vesa-halterung zur montage hinter dem monitor. windows 11 pro ist bereits vorinstalliert (tipp: bei mini-pcs empfiehlt sich vor der ersten einrichtung wie üblich eine saubere neuinstallation von windows). wofür eignet sich der soyo m5? - homeoffice &amp; multi-monitor-setup: durch hdmi, displayport und usb-c lassen sich bis zu drei 4k-monitore gleichzeitig betreiben – ideal für produktives arbeiten mit vielen fenstern, office-anwendungen, browser-tabs und videokonferenzen. - homeserver &amp; smart home: dank des niedrigen stromverbrauchs (im leerlauf unter 6 watt) und der leisen kühlung eignet sich der rechner hervorragend als 24/7-server für home assistant, pi-hole, docker-container oder als plex/jellyfin-medienserver. - wohnzimmer-pc / streaming-box: kompakt, unauffällig und stark genug für flüssiges 4k-streaming (youtube, netflix, prime etc.). - retro-emulation &amp; casual gaming: ältere pc-klassiker, indie-games (z. b. minecraft, lol, cs2 auf niedrigen settings) sowie emulatoren (gamecube, wii, ps2) laufen dank der radeon-grafik ordentlich. für aktuelle aaa-titel ist er natürlich nicht ausgelegt. lieferumfang : - soyo m5 mini-pc - 65w-netzteil - hdmi-kabel - vesa-halterung inkl. schrauben - bedienungsanleitung",
+  "rule": "Mini-PC (Ryzen oder N100)",
+  "temp": 586,
+  "found_at": "2026-12-07T16:31:02.178628+01:00"
  }
 ]
