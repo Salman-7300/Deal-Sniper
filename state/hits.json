@@ -1,16 +1,5 @@
 [
  {
-  "guid": "897404ec479636feaeaf02a4",
-  "title": "Lenovo Legion 27\" Gaming Monitor 240Hz | QHD 2560x1440 IPS-Display | AMD FreeSync Premium | HDMI 2.1",
-  "link": "https://www.mydealz.de/deals/lenovo-legion-27-gaming-monitor-240hz-qhd-2560x1440-ips-display-amd-freesync-premium-hdmi-21-2829953",
-  "price": 139.0,
-  "merchant": "MediaMarkt",
-  "haystack": "lenovo legion 27\" gaming monitor 240hz | qhd 2560x1440 ips-display | amd freesync premium | hdmi 2.1 139€ - mediamarkt lenovo legion 27q-10 premium gaming monitor - das high-end display für professionelle gamer und content creator | 27 zoll großformat mit revolutionären 240hz refresh rate für ultra-flüssiges und reaktionsschnelles gaming | ultra-scharfe wqhd-auflösung 2560x1440 pixel für detaillierte spielgrafiken und breite betrachtungswinkel | premium ips-panel-technologie mit flacher, entspiegelter oberfläche - eliminiert störende blendeffekte und reflexionen für marathon-gaming-sessions ohne augenstress | intelligente adaptive synchronisations-technologie zur eliminierung von screen tearing und stuttering: amd freesync premium offiziell zertifiziert mit variabler bildfrequenz + nvidia g-sync compatible zertifiziert für alle modernen geforce-grafikkarten | hochmoderne multi-input-konnektivität für maximale flexibilität: displayport 1.4 + 2x hdmi 2.1 tmds + usb-c 3.0 mit integriertem displayport 1.4 + 2x usb-a 3.0 downstream + 3.5mm audio line-out + standard ac-in c14 netzanschluss | professionelle farbgenauigkeit und -tiefe: 99% srgb-farbraum-abdeckung mit 10bit farbtiefe | eyesafe 2.0 premium-zertifizierung - wissenschaftlich validierter augenschutz für lange gaming- und work-sessions | vollständig ergonomischer, hochwertiger standfuß mit extremen verstellmöglichkeiten: höhenverstellung bis zu 135mm spielraum + pivot-rotation ±90° für portrait-modus + horizontale drehung ±30° + neigungsbereich +22° bis -5° - individuell anpassbar für perfekte ergonomische sitzhaltung | speziell entwickelt für: esports profis, competitive gaming, streaming gamer, video/foto editoren, professionelle content creator und alle, die kein kompromisse bei display-qualität machen | die ultimative kombination aus gaming-performance und professioneller bildverarbeitung",
-  "rule": "27\" WQHD Monitor 144Hz+",
-  "temp": 71,
-  "found_at": "2026-08-24T21:02:15.895322+02:00"
- },
- {
   "guid": "f04b17c187699fc16b50df08",
   "title": "Fujitsu Q958 Mini PC Sammeldeal - Intel i5 8th 9th Gen, i3 8th 9th Gen, 8 - 16GB RAM, M.2 SSD Slot, 128-512GB SSD - refurbished ab 99€",
   "link": "https://www.mydealz.de/deals/fujitsu-q958-mini-pc-sammeldeal-intel-i5-8th-9th-gen-i3-8th-9th-gen-8-16gb-ram-m2-ssd-slot-128-512gb-ssd-gebraucht-2775281",
@@ -1648,5 +1637,16 @@
   "rule": "Mini-PC (Ryzen oder N100)",
   "temp": 238,
   "found_at": "2026-12-09T22:11:42.922365+01:00"
+ },
+ {
+  "guid": "b5eb175678ecb7b16bfd4d0c",
+  "title": "SanDisk Western Digital PC SN5000S NVMe M.2 2280 SSD 512 GB für 67,19 € inkl. Versand (Neu: Sonstige / OEM)",
+  "link": "https://www.mydealz.de/deals/sandisk-western-digital-pc-sn5000s-nvme-m2-2280-ssd-512-gb-fur-6719-eur-inkl-versand-neu-sonstige-oem-2893590?utm_source=rss&utm_medium=rss&utm_campaign=group-ssd&utm_content=sandisk-western-digital-pc-sn5000s-nvme-m2-2280-ssd-512-gb-fur-6719-eur-inkl-versand-neu-sonstige-oem-2893590",
+  "price": 67.19,
+  "merchant": "eBay",
+  "haystack": "sandisk western digital pc sn5000s nvme m.2 2280 ssd 512 gb für 67,19 € inkl. versand (neu: sonstige / oem) 67,19€ - ebay bei ebay gibt es aktuell über den händler it-tradeport (99,7 % positive bewertungen, über 750 verkaufte einheiten) die sandisk western digital pc sn5000s nvme ssd mit 512 gb im formfaktor m.2 2280 für 67,19 € inkl. kostenlosem versand. auf den regulären angebotspreis von 69,99 € greift aktuell der ebay gutscheincode perfectebay4 mit 4 % rabatt (gültig bis 14.12.2026). der nächste preis auf idealo liegt bei 79,99 €, somit spart ihr hier rund 12,80 € bzw. etwa 16 %. wichtige details &amp; zustand: • zustand: neu, sonstige (laut händler neuwertig ohne ovp, typische oem ware) • modell: sandisk / western digital pc sn5000s (sdeqnsj-512g) • kapazität &amp; format: 512 gb, m.2 2280 • schnittstelle: pcie 4.0 x4 nvme • versand &amp; rückgabe: kostenloser versand aus deutschland (2 bis 3 werktage), 14 tage kostenlose rückgabe als kompakte 512 gb system- oder zweit-ssd für laptop, mini-pc oder office-rechner ist die sn5000s für unter 70 € in der aktuellen speicherpreislage solide aufgestellt. nutzt jemand von euch die oem-variante bereits im dauerbetrieb oder im notebook?",
+  "rule": "Mini-PC (Ryzen oder N100)",
+  "temp": 93,
+  "found_at": "2026-12-12T00:38:56.025468+01:00"
  }
 ]
