@@ -1,16 +1,5 @@
 [
  {
-  "guid": "e48f93319cd20f8d587b18af",
-  "title": "Dell Alienware AW2725DM Gaming Monitor (27\") WQHD, IPS, 180Hz, 1ms GtG, 2x HDMI, 1x DP (0,98€ Lieferung an DHL PaketShop)",
-  "link": "https://www.mydealz.de/deals/dell-alienware-aw2725dm-gaming-monitor-27-wqhd-ips-180hz-1ms-gtg-2x-hdmi-1x-dp-098eur-lieferung-an-dhl-paketshop-2835963",
-  "price": 153.98,
-  "merchant": "Alza",
-  "haystack": "dell alienware aw2725dm gaming monitor (27\") wqhd, ips, 180hz, 1ms gtg, 2x hdmi, 1x dp (0,98€ lieferung an dhl paketshop) 153,98€ - alza moin zusammen, wer auf der suche nach einem schnellen 27-zoll-gaming-monitor mit qhd-auflösung ist, bekommt mit dem alienware aw2725dm einen schicken gaming-monitor mit fast-ips-panel, 180 hz und adaptive sync. highlights ️ 27 zoll / 68,6 cm qhd / 2560 × 1440 pixel ⚡ 180 hz bildwiederholrate bis zu 1 ms gtg im extreme-modus 95 % dci-p3 400 cd/m² helligkeit vesa displayhdr 400 amd freesync &amp; nvidia g-sync-kompatibel 178° betrachtungswinkel 1× displayport 1.4 + 2× hdmi 2× usb-a + 1× usb-b höhenverstellbar, neigbar, schwenkbar und pivot-fähig vesa 100 × 100 mm",
-  "rule": "27\" WQHD Monitor 144Hz+",
-  "temp": 108,
-  "found_at": "2026-09-07T14:40:30.714253+02:00"
- },
- {
   "guid": "1fe24b30d014b1b911a6aaae",
   "title": "NBB Angebote der Woche [37/26] | z.B. ViewSonic VA3208 32\" 4K-Monitor | auch HP 255R G10 mit R3 7335U, 16/512GB FHD & ASUS 24\" FHD-Monitor",
   "link": "https://www.mydealz.de/deals/nbb-angebote-der-woche-3726-zb-viewsonic-va3208-32-4k-monitor-auch-hp-255r-g10-mit-r3-7335u-16512gb-fhd-asus-24-fhd-monitor-2836176",
@@ -1648,5 +1637,16 @@
   "rule": "Mini-PC (Ryzen oder N100)",
   "temp": 986,
   "found_at": "2026-12-30T20:38:22.891566+01:00"
+ },
+ {
+  "guid": "d9fa4a4c515557a3eb4790dc",
+  "title": "SOYO M5 Mini-PC | AMD Ryzen 3 4300U | 16 GB RAM | 512 GB SSD | Windows 11 Pro",
+  "link": "https://www.mydealz.de/deals/soyo-m5-mini-pc-amd-ryzen-3-4300u-16-gb-ram-512-gb-ssd-windows-11-pro-2905003?utm_source=rss&utm_medium=rss&utm_campaign=group-mini-pc&utm_content=soyo-m5-mini-pc-amd-ryzen-3-4300u-16-gb-ram-512-gb-ssd-windows-11-pro-2905003",
+  "price": 168.49,
+  "merchant": "AliExpress",
+  "haystack": "soyo m5 mini-pc | amd ryzen 3 4300u | 16 gb ram | 512 gb ssd | windows 11 pro 168,49€ - aliexpress wer einen günstigen und kompakten mini-pc sucht, sollte sich den soyo m5 einmal anschauen. für einen kleinen preis bekommt man hier eine durchaus interessante ausstattung: technische daten: amd ryzen 3 4300u (4 kerne / 4 threads) 16 gb lpddr4 ram 512 gb m.2 ssd windows 11 pro (vorinstalliert) amd radeon graphics hdmi 2.0 displayport 1.4 usb-c 6x usb 3.0 gigabit-lan wlan / bluetooth abmessungen: ca. 128 × 128 × 48 mm was spricht dafür? sehr kompakte bauform 16 gb ram und 512 gb ssd bereits ab werk drei monitoranschlüsse, bis zu 3 displays gleichzeitig interessant als office-pc, zweitrechner, multimedia-pc oder kleiner home-server ordentliche anschlussausstattung was sollte man beachten? der ryzen 3 4300u ist bereits aus dem jahr 2020. die 16 gb ram sind verlötet und nicht erweiterbar. kein gaming-pc für anspruchsvolle aktuelle spiele. fazit: natürlich handelt es sich nicht um ein performance-monster. für typische office-aufgaben, surfen, multimedia oder einen kleinen homeserver ist die ausstattung aber durchaus interessant. gerade die kombination aus 16 gb ram, 512 gb ssd und ryzen-prozessor macht das gerät in der preisklasse spannend.",
+  "rule": "Mini-PC (Ryzen oder N100)",
+  "temp": 1012,
+  "found_at": "2027-01-01T17:45:10.988395+01:00"
  }
 ]
